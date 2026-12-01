@@ -1,0 +1,923 @@
+{
+  "abortion": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "illegal": 0,
+      "life only": 0.2,
+      "life or health": 0.3,
+      "specified exceptions": 0.4,
+      "broad social or economic grounds": 0.7,
+      "on request with major barriers": 0.8,
+      "on request without undue restrictions": 1
+    },
+    "dimension": "Legal rights",
+    "description": "Legal availability of abortion; consider gestational limits, grounds and barriers."
+  },
+  "contraception access": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "consent to medical treatment": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "reproductive decision-making": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "forced sterilization": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "legal": 0,
+      "partially prohibited": 0.5,
+      "prohibited": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "female genital mutilation law": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "legal": 0,
+      "partially prohibited": 0.5,
+      "prohibited": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "female genital mutilation prevalence": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "number",
+    "units": "fraction of specified population (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "inverse_power",
+      "power": 4
+    },
+    "dimension": "Statistical outcomes",
+    "description": "Share of women and girls aged 15–49 who have undergone FGM, where comparable."
+  },
+  "unmet need for family planning": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "number",
+    "units": "fraction of specified population (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "inverse_power",
+      "power": 1
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "maternal mortality": {
+    "group": "Bodily autonomy and health",
+    "weight": 1,
+    "type": "number",
+    "units": "deaths per 100,000 live births; 100 is half-score",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "inverse_scale",
+      "halfScore": 100
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "forced marriage": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "legal": 0,
+      "partially prohibited": 0.5,
+      "prohibited": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "child marriage law": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no minimum age": 0,
+      "under 16 permitted": 0.2,
+      "16 or 17 permitted": 0.5,
+      "18 with exceptions": 0.8,
+      "18 without exceptions": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "child marriage prevalence": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "number",
+    "units": "fraction of specified population (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "inverse_power",
+      "power": 1
+    },
+    "dimension": "Statistical outcomes",
+    "description": "Share of women aged 20–24 married or in union before age 18."
+  },
+  "unmarried women's legal autonomy": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "married women's legal autonomy": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "equality within marriage": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "divorce rights": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "child custody rights": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "guardianship of children": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "inheritance from parents": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "inheritance from spouse": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "marital property rights": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "polygyny law": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "permitted for men only": 0,
+      "restricted for men only": 0.5,
+      "gender-equal rules": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "nationality transfer to children": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "nationality transfer to spouse": {
+    "group": "Family and personal status",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "right to vote": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "right to hold public office": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "constitutional sex equality": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "sex discrimination law": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "access to justice": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "equal legal testimony": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "freedom of movement": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "passport and international travel": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "choice of residence": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "freedom of dress": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "freedom of association": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "women in national or state legislature": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "number",
+    "units": "female share (0 to 1); 0.5 = parity",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "target",
+      "target": 0.5
+    },
+    "dimension": "Statistical outcomes",
+    "description": "Female share in the lower or single legislative chamber; for states, specify chamber."
+  },
+  "women in cabinet or executive": {
+    "group": "Civil and political rights",
+    "weight": 1,
+    "type": "number",
+    "units": "female share (0 to 1); 0.5 = parity",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "target",
+      "target": 0.5
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "access to education": {
+    "group": "Education",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "none": 0,
+      "primary only": 0.25,
+      "through lower secondary": 0.5,
+      "through upper secondary": 0.75,
+      "higher education with restrictions": 0.9,
+      "equal": 1
+    },
+    "dimension": "Legal rights",
+    "description": "Legal and systematic access across education levels. Use outcome indicators separately."
+  },
+  "primary school completion ratio": {
+    "group": "Education",
+    "weight": 1,
+    "type": "number",
+    "units": "female rate / male rate; 1 = equal",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "target",
+      "target": 1
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "secondary school completion ratio": {
+    "group": "Education",
+    "weight": 1,
+    "type": "number",
+    "units": "female rate / male rate; 1 = equal",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "target",
+      "target": 1
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "tertiary enrollment ratio": {
+    "group": "Education",
+    "weight": 1,
+    "type": "number",
+    "units": "female rate / male rate; 1 = equal",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "target",
+      "target": 1
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "literacy ratio": {
+    "group": "Education",
+    "weight": 1,
+    "type": "number",
+    "units": "female rate / male rate; 1 = equal",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "target",
+      "target": 1
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "school sexual harassment law": {
+    "group": "Education",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "right to work": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "choice of occupation": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "equal pay law": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "employment discrimination law": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "workplace sexual harassment law": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "pregnancy dismissal protection": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "paid maternity leave": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "number",
+    "units": "paid weeks at full wage equivalent; target 26",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "target",
+      "target": 26
+    },
+    "dimension": "Statistical outcomes",
+    "description": "Weeks × fraction of wages replaced; document eligibility and any cap."
+  },
+  "paid leave for second parent": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "number",
+    "units": "paid weeks at full wage equivalent; target 12",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "target",
+      "target": 12
+    },
+    "dimension": "Statistical outcomes",
+    "description": "Weeks × wage replacement fraction available to the second parent; document eligibility."
+  },
+  "property ownership": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "right to open bank account": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "right to sign contracts": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "right to start a business": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "access to credit": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "pension rights": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "denied": 0,
+      "restricted": 0.3,
+      "partially equal": 0.6,
+      "equal": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "pay gap": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "number",
+    "units": "signed fraction; 0.20 = 20% gap",
+    "min": null,
+    "max": 1,
+    "formula": {
+      "kind": "gap"
+    },
+    "dimension": "Statistical outcomes",
+    "description": "(Men’s earnings − women’s earnings) / men’s earnings. Record comparable hourly earnings where possible and specify methodology."
+  },
+  "wealth gap": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "number",
+    "units": "signed fraction; 0.20 = 20% gap",
+    "min": null,
+    "max": 1,
+    "formula": {
+      "kind": "gap"
+    },
+    "dimension": "Statistical outcomes",
+    "description": "(Men’s individual wealth − women’s individual wealth) / men’s individual wealth. Specify unit, mean/median and treatment of joint assets."
+  },
+  "labor force participation ratio": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "number",
+    "units": "female rate / male rate; 1 = equal",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "target",
+      "target": 1
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "women in managerial positions": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "number",
+    "units": "female share (0 to 1); 0.5 = parity",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "target",
+      "target": 0.5
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "unpaid care work gap": {
+    "group": "Work and economic rights",
+    "weight": 1,
+    "type": "number",
+    "units": "female unpaid hours / male unpaid hours; 1 = equal",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "inverse_ratio"
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "domestic violence law": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "domestic violence protection orders": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "marital rape law": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "legal": 0,
+      "partially prohibited": 0.5,
+      "prohibited": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "rape law and consent": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no effective criminalization": 0,
+      "force-based or major exceptions": 0.4,
+      "consent-based with gaps": 0.7,
+      "consent-based without major gaps": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "sexual harassment in public": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "honor crime sentencing exemptions": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "legal": 0,
+      "partially prohibited": 0.5,
+      "prohibited": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "trafficking protection": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "categorical",
+    "options": {
+      "no protection": 0,
+      "partial protection": 0.5,
+      "full protection": 1
+    },
+    "dimension": "Legal rights"
+  },
+  "intimate partner violence prevalence": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "number",
+    "units": "fraction of specified population (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "inverse_power",
+      "power": 1
+    },
+    "dimension": "Statistical outcomes",
+    "description": "Share of ever-partnered women experiencing physical or sexual intimate partner violence in the past 12 months; record survey population."
+  },
+  "non-partner sexual violence prevalence": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "number",
+    "units": "fraction of specified population (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "inverse_power",
+      "power": 1
+    },
+    "dimension": "Statistical outcomes",
+    "description": "Share of women experiencing non-partner sexual violence; specify period and population, prefer lifetime for comparison."
+  },
+  "female homicide rate": {
+    "group": "Violence and personal safety",
+    "weight": 1,
+    "type": "number",
+    "units": "female homicide victims per 100,000 women; 5 is half-score",
+    "min": 0,
+    "max": null,
+    "formula": {
+      "kind": "inverse_scale",
+      "halfScore": 5
+    },
+    "dimension": "Statistical outcomes"
+  },
+  "support for equal employment rights": {
+    "group": "Public opinion",
+    "weight": 1,
+    "type": "number",
+    "units": "share supporting equality (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "identity"
+    },
+    "dimension": "Public opinion",
+    "description": "Share supporting equal employment rights; record exact question."
+  },
+  "support for women political leaders": {
+    "group": "Public opinion",
+    "weight": 1,
+    "type": "number",
+    "units": "share supporting equality (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "identity"
+    },
+    "dimension": "Public opinion",
+    "description": "Share supporting women as political leaders; record exact question."
+  },
+  "acceptance of domestic violence": {
+    "group": "Public opinion",
+    "weight": 1,
+    "type": "number",
+    "units": "fraction of specified population (0 to 1)",
+    "min": 0.0,
+    "max": 1.0,
+    "formula": {
+      "kind": "inverse_power",
+      "power": 1
+    },
+    "dimension": "Public opinion",
+    "description": "Share of survey respondents who justify wife beating in at least one specified circumstance; record survey wording."
+  }
+}
